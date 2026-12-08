@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk pacar aku Syakila ❤️</title>
+<meta name="claude:search" content="Halaman kado digital romantis untuk pasangan, mirip situs gift personal. Pengunjung membuka amplop, membaca surat yang mengetik sendiri, melihat hitungan hari bersama, membuka kartu alasan cinta, lalu menjawab pertanyaan kejutan dengan hujan hati. Tampilan lembut bernuansa pink.">
+<style>
+:root{--bg:#fff1f3;--card:#ffffff;--ink:#4a1d2b;--soft:#9b5a6c;--pri:#e8476b;--pri2:#ff8fa8;--shadow:rgba(232,71,107,.18);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0f15;--card:#2b1620;--ink:#ffe3ea;--soft:#d79bad;--pri:#ff6b8b;--pri2:#c2415f;--shadow:rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d0f15;--card:#2b1620;--ink:#ffe3ea;--soft:#d79bad;--pri:#ff6b8b;--pri2:#c2415f;--shadow:rgba(0,0,0,.4);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;text-align:center;overflow-x:hidden}
+h1,h2{font-family:'Brush Script MT','Segoe Script',cursive,Georgia,serif;font-weight:400;color:var(--pri);margin:0 0 .4em}
+h1{font-size:clamp(2.6rem,10vw,4.2rem)}h2{font-size:clamp(2rem,7vw,2.8rem)}
+section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.5rem 1.2rem;max-width:640px;margin:0 auto}
+.hidden{display:none!important}
+p{line-height:1.7;color:var(--soft);margin:.4em 0}
+button{font:inherit;cursor:pointer;border:0;border-radius:999px;padding:.85em 1.8em;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-size:1.05rem;box-shadow:0 8px 20px var(--shadow);transition:transform .2s}
+button:hover{transform:scale(1.06)}
+.env{font-size:6rem;animation:beat 1.4s infinite;cursor:pointer;background:none;box-shadow:none;padding:0}
+@keyframes beat{50%{transform:scale(1.15)}}
+.letter{background:var(--card);border-radius:18px;padding:1.6rem 1.4rem;box-shadow:0 12px 30px var(--shadow);text-align:left;min-height:15rem;width:100%;border:1px solid var(--pri2)}
+.letter p{color:var(--ink);font-size:1.1rem;white-space:pre-wrap;margin:0}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--pri);vertical-align:middle;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:0}}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;width:100%;margin:1rem 0}
+.counter div{background:var(--card);border-radius:14px;padding:.9rem .2rem;box-shadow:0 6px 16px var(--shadow)}
+.counter b{display:block;font-size:1.8rem;color:var(--pri)}.counter span{font-size:.75rem;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;width:100%;margin-top:1rem}
+.flip{perspective:700px;height:130px;cursor:pointer;background:none;box-shadow:none;padding:0;border-radius:16px}
+.flip:hover{transform:none}
+.inner{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;display:flex;align-items:center;justify-content:center;padding:.8rem;font-size:.95rem;line-height:1.4}
+.front{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-size:2rem}
+.back{background:var(--card);color:var(--ink);transform:rotateY(180deg);border:1px solid var(--pri2)}
+.btns{position:relative;height:150px;width:100%;margin-top:1.4rem;display:flex;gap:1rem;justify-content:center;align-items:flex-start}
+#no{background:var(--soft);box-shadow:none}
+.heart{position:fixed;top:-2rem;pointer-events:none;z-index:50;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.6}}
+.float{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float i{position:absolute;bottom:-2rem;font-style:normal;opacity:.35;animation:up linear infinite}
+@keyframes up{to{transform:translateY(-110vh)}}
+section,.cards,.counter{position:relative;z-index:1}
+.tiny{font-size:.8rem;margin-top:2rem}
+</style>
+</head>
+<body>
+<div class="float" id="float"></div>
+
+<section id="s1">
+  <p>Ada sesuatu yang spesial untukmu…</p>
+  <button class="env" id="env" aria-label="Buka amplop">💌</button>
+  <h1 id="title">Untuk Syakilaku Sayang</h1>
+  <p>Ketuk amplopnya ya sayangggg</p>
+</section>
+
+<section id="s2" class="hidden">
+  <h2>Sebuah surat kecil</h2>
+  <div class="letter"><p id="letter"></p><span class="cursor"></span></div>
+  <button id="next2" class="hidden" style="margin-top:1.4rem">Lanjut ❤</button>
+</section>
+
+<section id="s3" class="hidden">
+  <h2>Sudah berapa lama kita pacaran?</h2>
+  <div class="counter">
+    <div><b id="d">0</b><span>hari</span></div>
+    <div><b id="h">0</b><span>jam</span></div>
+    <div><b id="m">0</b><span>menit</span></div>
+    <div><b id="s">0</b><span>detik</span></div>
+  </div>
+  <p>…dan aku masih jatuh cinta setiap harinya.</p>
+  <button id="next3" style="margin-top:1.2rem">Ada lagi 🎁</button>
+</section>
+
+<section id="s4" class="hidden">
+  <h2>Alasan aku sayang kamu</h2>
+  <p>Ketuk kartunya satu per satu</p>
+  <div class="cards" id="cards"></div>
+  <button id="next4" style="margin-top:1.6rem">Satu pertanyaan terakhir</button>
+</section>
+
+<section id="s5" class="hidden">
+  <h1 id="q">Maukah kamu maafin aku?</h1>
+  <div class="btns" id="btns">
+    <button id="yes">Mau 💖</button>
+    <button id="no">Tidak</button>
+  </div>
+  <div id="done" class="hidden">
+    <h2>Yeay! Aku sayang kamu 💕</h2>
+    <p id="final"></p>
+  </div>
+  <p class="tiny">Dibuat dengan cinta ✨</p>
+</section>
+
+<script>
+// ====== UBAH BAGIAN INI ======
+var CONFIG = {
+  nama: "Syakila sayangg",
+  dari: "Aku",
+  mulai: "2026-08-17T00:00:00",
+  surat: "Sayang..\n\nAku minta maaf yaa udah buat kamu sedih lagii. Aku tahu kata maaf tidak merubah apa-apa, tapi cuma ini yang bisa aku ucapkan. Aku tahu aku salah, aku jahat, tapi aku nggak ada maksud buat kamu sedih, sayanggg.\n\nAku bener-bener nyesel, sayangg.\n\nSekali lagi aku minta maaf.\n\nAKU SAYANG SAMA KAMU\nI LOVE YOU SAYANGNYA AKU",
+  alasan: [
+    "Senyummu bikin hariku cerah",
+    "Kamu selalu ada saat aku lelah",
+    "Tawamu adalah suara favoritku",
+    "Kamu menerima aku apa adanya",
+    "Kamu sabar menghadapi aku",
+    "Bersamamu semuanya terasa mudah"
+  ],
+  penutup: "Terima kasih sudah memaafkan aku. Aku janji nggak akan buat kamu sedih lagi dan akan terus berusaha jadi lebih baik lagi."
+};
+// =============================
+var $=function(i){return document.getElementById(i)};
+function show(id){var el=$(id);el.classList.remove('hidden');setTimeout(function(){el.scrollIntoView({behavior:'smooth'})},50)}
+$('title').textContent="Untukmu "+CONFIG.nama;
+var fl=$('float');
+for(var i=0;i<14;i++){var e=document.createElement('i');e.textContent=['💗','💕','🌸','✨'][i%4];e.style.left=Math.random()*100+'%';e.style.fontSize=(1+Math.random()*1.5)+'rem';e.style.animationDuration=(8+Math.random()*10)+'s';e.style.animationDelay=(-Math.random()*10)+'s';fl.appendChild(e)}
+
+function rain(n){for(var i=0;i<n;i++){(function(i){setTimeout(function(){var h=document.createElement('div');h.className='heart';h.textContent=['❤','💖','💕','💗','🌸'][Math.floor(Math.random()*5)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(1+Math.random()*2)+'rem';h.style.animationDuration=(2+Math.random()*3)+'s';document.body.appendChild(h);setTimeout(function(){h.remove()},5500)},i*60)})(i)}}
+
+$('env').onclick=function(){rain(25);show('s2');type()};
+function type(){var t=CONFIG.surat+"\n\n— "+CONFIG.dari+" ❤",i=0,el=$('letter');(function go(){if(i<=t.length){el.textContent=t.slice(0,i++);setTimeout(go,38)}else{$('next2').classList.remove('hidden')}})()}
+$('next2').onclick=function(){show('s3');tick()};
+function tick(){var s=new Date(CONFIG.mulai).getTime();function u(){var d=Math.max(0,Date.now()-s)/1000;$('d').textContent=Math.floor(d/86400);$('h').textContent=Math.floor(d/3600);$('m').textContent=Math.floor(d/60);$('s').textContent=Math.floor(d)}u();setInterval(u,1000)}
+$('next3').onclick=function(){show('s4')};
+
+CONFIG.alasan.forEach(function(a,i){var b=document.createElement('button');b.className='flip';b.innerHTML='<div class="inner"><div class="face front">'+['💝','🌹','💞','🧸','🌷','💫'][i%6]+'</div><div class="face back">'+a+'</div></div>';b.onclick=function(){b.classList.toggle('on')};$('cards').appendChild(b)});
+$('next4').onclick=function(){show('s5')};
+
+var no=$('no'),box=$('btns'),texts=["Yakin?","Coba pikir lagi 🥺","Jangan gitu dong","Tombol ini rusak lho","Pencet yang satunya aja 💖"],n=0;
+function dodge(){n++;no.textContent=texts[n%texts.length];no.style.position='absolute';var w=box.clientWidth-no.offsetWidth,h=box.clientHeight-no.offsetHeight;no.style.left=Math.max(0,Math.random()*w)+'px';no.style.top=Math.max(0,Math.random()*h)+'px';var y=$('yes');y.style.transform='scale('+Math.min(1.8,1+n*.1)+')'}
+no.addEventListener('mouseenter',dodge);no.addEventListener('touchstart',function(e){e.preventDefault();dodge()},{passive:false});no.onclick=dodge;
+$('yes').onclick=function(){box.classList.add('hidden');$('q').classList.add('hidden');$('done').classList.remove('hidden');$('final').textContent=CONFIG.penutup;rain(90)};
+</script>
+</body>
+</html>
